@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farm Connect - Order History</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+  <main class="main-content">
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+      <a href="#">Home</a>
+      <span>»</span>
+      <a href="#">My Account</a>
+      <span>»</span>
+      <span class="breadcrumb-active">Order History</span>
+    </div>
+
+    <!-- Page Title -->
+    <h1 class="page-title">Order History</h1>
+
+    <!-- Order Table -->
+    <div class="table-container">
+      <table class="order-table">
+
+        <!-- Table Header -->
+        <thead>
+          <tr>
+            <th>Order No.</th>
+            <th>Date</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+
+        <!-- Table Body -->
+        <tbody>
+          <tr onclick="openModal()" style="cursor: pointer;">
+            <td>#20eri3</td>
+            <td>6 August, 2026</td>
+            <td><span class="status-badge">delivering</span></td>
+          </tr>
+          <tr onclick="openModal()" style="cursor: pointer;">
+            <td>#20eri3</td>
+            <td>6 August, 2026</td>
+            <td><span class="status-badge">delivering</span></td>
+          </tr>
+          <tr onclick="openModal()" style="cursor: pointer;">
+            <td>#20eri3</td>
+            <td>6 August, 2026</td>
+            <td><span class="status-badge">delivering</span></td>
+          </tr>
+          <tr onclick="openModal()" style="cursor: pointer;">
+            <td>#20eri3</td>
+            <td>6 August, 2026</td>
+            <td><span class="status-badge">delivering</span></td>
+          </tr>
+          <tr onclick="openModal()" style="cursor: pointer;">
+            <td>#20eri3</td>
+            <td>6 August, 2026</td>
+            <td><span class="status-badge">delivering</span></td>
+          </tr>
+        </tbody>
+
+      </table>
+
+      <!-- Pagination -->
+      <div class="pagination">
+        <span class="pagination-info">1 - 5 of 5</span>
+        <button class="pagination-btn" disabled>
+            <i class="bi bi-arrow-left-square"></i>
+        </button>
+        <button class="pagination-btn">
+            <i class="bi bi-arrow-right-square"></i>
+        </button>
+      </div>
+
+    </div>
+  </main>
+
+<!-- ==============================
+       FLOATING MODAL OVERLAY
+  ============================== -->
+ 
+  <!-- Dark background overlay - clicking it closes the modal -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal()"></div>
+ 
+  <!-- Floating Order Details Card -->
+  <div class="modal-card" id="modalCard">
+ 
+    <!-- Close Button -->
+    <button class="modal-close" onclick="closeModal()">✕</button>
+ 
+    <!-- Delivery Status Badge -->
+    <div class="modal-status-badge">Delivery Status: Pending</div>
+ 
+    <!-- ==============================
+         ACCORDION 1 - Personal Details
+    ============================== -->
+    <div class="accordion">
+      <div class="accordion-header" onclick="toggleAccordion(this)">
+        <h2>Personal Details</h2>
+        <i class="bi bi-chevron-down flipped"></i>
+      </div>
+      <div class="accordion-content open">
+        <div class="detail-group">
+          <p class="detail-label">Name</p>
+          <p class="detail-value">John Doe</p>
+        </div>
+        <div class="detail-group">
+          <p class="detail-label">Email:</p>
+          <p class="detail-value">Johndoe@gmail.com</p>
+        </div>
+        <div class="detail-group">
+          <p class="detail-label">Phone</p>
+          <p class="detail-value">+234 811 222 333</p>
+        </div>
+      </div>
+    </div>
+ 
+    <hr class="divider">
+ 
+    <!-- ==============================
+         ACCORDION 2 - Delivery Details
+    ============================== -->
+    <div class="accordion">
+      <div class="accordion-header" onclick="toggleAccordion(this)">
+        <h2>Delivery Details</h2>
+        <i class="bi bi-chevron-down flipped"></i>
+      </div>
+      <div class="accordion-content open">
+        <div class="detail-group">
+          <p class="detail-label">Address:</p>
+          <p class="detail-value">123 Street name Off Area 11</p>
+        </div>
+        <div class="detail-group">
+          <p class="detail-label">State:</p>
+          <p class="detail-value">Lagos</p>
+        </div>
+        <div class="detail-group">
+          <p class="detail-label">Country:</p>
+          <p class="detail-value">Nigeria</p>
+        </div>
+      </div>
+    </div>
+ 
+    <hr class="divider">
+ 
+    <!-- ==============================
+         ACCORDION 3 - Items
+    ============================== -->
+    <div class="accordion">
+      <div class="accordion-header" onclick="toggleAccordion(this)">
+        <h2>Items</h2>
+        <i class="bi bi-chevron-down flipped"></i>
+      </div>
+      <div class="accordion-content open">
+ 
+        <!-- Item 1 -->
+          <div class="order-item">
+            <div class="item-image">
+              <img src="../pictures/Corn.png" alt="Nigeria Yellow Corn">
+            </div>
+            <div class="item-details">
+              <p class="item-name">Nigeria Yellow Corn</p>
+              <p class="item-qty">Qty: 1</p>
+            </div>
+            <div class="item-price">N40.00</div>
+          </div>
+ 
+          <!-- Item 2 -->
+          <div class="order-item">
+            <div class="item-image">
+              <img src="../pictures/Tomato.png" alt="Red Tomato">
+            </div>
+            <div class="item-details">
+              <p class="item-name">Freshly Picked Red Tomato</p>
+              <p class="item-qty">Qty: 1</p>
+            </div>
+            <div class="item-price">N40.00</div>
+          </div>
+          
+        <!-- Order Summary -->
+        <div class="order-summary">
+          <div class="summary-row">
+            <span>Subtotal:</span>
+            <span>N80.00</span>
+          </div>
+          <div class="summary-row">
+            <span>Discount:</span>
+            <span>N0.00</span>
+          </div>
+          <div class="summary-row">
+            <span>Delivery Fee:</span>
+            <span>N0.00</span>
+          </div>
+          <div class="summary-row">
+            <span>VAT:</span>
+            <span>N2.00</span>
+          </div>
+          <div class="summary-row total">
+            <span>Total</span>
+            <span>N82.00</span>
+          </div>
+        </div>
+ 
+      </div>
+    </div>
+ 
+  </div>
+  
+  <!-- FOOTER -->
+    <footer id="contact">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Stay in Touch</h4>
+        <div class="footer-form">
+          <input type="email" placeholder="Your email address" />
+          <button class="btn btn-green">Subscribe</button>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <p>(+234) 090 778 5814</p>
+        <p>8725, Achala Layout, Awka, Lagos</p>
+        <p>farmconnect420@personal.com</p>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+            <i class="bi bi-instagram"></i>
+            <i class="bi bi-facebook"></i>
+            <i class="bi bi-twitter"></i>
+            <i class="bi bi-github"></i>
+        </div>
+      </div>
+    </div>
+    <div class="footer-tagline">
+        <div class="footer-tagline-text">
+            <h3>We believe in<br> 
+            <span>change from</span><br>
+            <span>the ground up</span>
+            </h3>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a> |
+                <a href="#">Terms of Use</a> |
+                <a href="#">Policy Cookies</a> |
+                <a href="#">Terms of Service</a> |
+                <a href="#">Testimonials</a> |
+                <a href="#">Financial Plan</a>
+            </div>
+        </div>
+        <img src="../pictures/Leaf Logo.png" alt="Leaf Logo">
+    </div>
+  </footer>
+  
+  <script>
+    function openModal() {
+      document.getElementById('modalOverlay').style.display = 'block';
+      document.getElementById('modalCard').style.display = 'block';
+    
+    }
+
+    function closeModal() {
+      document.getElementById('modalOverlay').style.display = 'none';
+      document.getElementById('modalCard').style.display = 'none';
+    }
+
+  
+    function toggleAccordion(element) {
+      const content = element.nextElementSibling;
+      const icon = element.querySelector('.bi-chevron-down');
+
+      
+      if (content.classList.contains('open')) {
+        content.classList.remove('open');
+        icon.classList.remove('flipped');
+      } else {
+        // If it's closed, open it
+        content.classList.add('open');
+        icon.classList.add('flipped');
+      }
+    
+      }
+  </script>
+</body>
+</html>
