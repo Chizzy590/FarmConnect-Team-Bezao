@@ -440,9 +440,6 @@ section{
     flex-wrap:wrap;
 }
 
-.btn-green{
-    display:none;
-}
 
 /* HERO */
 
@@ -2083,7 +2080,8 @@ SUCCESS PAGE RESPONSIVE
     display:flex;
     justify-content:space-between;
     align-items:center;
-    margin-bottom: 55px;
+    padding:8px 30px;
+    background:#fff;
 }
 
 .logo{
@@ -2113,11 +2111,18 @@ SUCCESS PAGE RESPONSIVE
     align-items:center;
     gap:1rem;
     font-size:1.1rem;
+    white-space:nowrap;
 }
+ .login-link span{
+        font-size:13px;
+    }
 
 .login-link .btn{
     width:160px;
     border-radius: 17px;
+    display:inline-flex;
+    padding:8px 16px;
+    font-size:13px;
 }
 
 /* ==========================
