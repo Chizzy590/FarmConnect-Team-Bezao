@@ -133,3 +133,26 @@
     display:block;
     border-radius:20px;
 }
+
+@media (max-width:768px){
+
+    .benefits-grid{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    .benefit-card{
+        height:auto;
+    }
+
+    .card-farmers,
+    .card-companies{
+        padding:20px;
+    }
+
+    .benefit-icons{
+        grid-template-columns:1fr;
+        gap:15px;
+    }
+
+}
