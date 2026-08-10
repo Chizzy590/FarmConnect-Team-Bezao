@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   
-    <link rel="stylesheet" href="/css/home.css">
+<link rel="stylesheet" href="../css/home.css">
 </head>
 <body>
    <header class="navbar-header">
@@ -18,28 +18,28 @@
     
     <!-- Left Section: Logo & Name -->
     <a href="/pages/home.html" class="nav-logo">
-      <img src="/icons/logo.svg" alt="Logo" class="logo-img">
+      <img src="../pictures/Leaf Logo.png" alt="Logo" class="logo-img">
       <span class="nav-name">FarmConnect</span>
     </a>
 
     <!-- Center Section: Search Engine -->
     <div class="nav-search-container">
-      <form class="nav-search-form" action="search-results.html" method="GET">
-        <input type="text" name="query" placeholder="Search For Text" class="search-input">
-        <button type="submit" class="search-submit-btn">
-          <img src="/icons/search.svg" alt="Search" class="search-img-icon">
-        </button>
-      </form>
+      <form class="nav-search-form" action="search_page.html" method="GET">
+    <input type="text" name="query" placeholder="Search For Text" class="search-input">
+    <button type="submit" class="search-submit-btn">
+        <img src="../icons/icon search.png" alt="Search" class="search-img-icon">
+    </button>
+</form>
     </div>
 
    
     <div class="nav-actions">
-      <a href="#" class="nav-icon-link">
+<a href="cart.html" class="nav-icon-link">
     
-        <img src="/icons/shopping cart.svg" alt="Cart" class="nav-icon">
+        <img src="../icons/icon cart.png" alt="Cart" class="nav-icon">
       </a>
-      <a href="/profile" class="nav-icon-link">
-        <img src="/icons/user.svg" alt="Profile" class="nav-icon">
+<a href="profile.html" class="nav-icon-link">
+ <img src="../icons/icon profile.png" alt="Profile" class="nav-icon">
       </a>
     </div>
 
@@ -52,15 +52,22 @@
   <aside class="category-sidebar">
     <h3 class="sidebar-title">Category</h3>
     <ul class="category-list">
-      <li class="category-item active"><i class="fa-solid fa-carrot"></i> Vegetables</li>
-      <li class="category-item"><i class="fa-solid fa-apple-whole"></i> Fruits</li>
-      <li class="category-item"><i class="fa-solid fa-wheat-awn"></i> Grains</li>
-      <li class="category-item"><i class="fa-solid fa-seedling"></i> Wheats</li>
-      <li class="category-item"><i class="fa-solid fa-cow"></i> Livestock</li>
-      <li class="category-item"><i class="fa-solid fa-jar"></i> Legumes</li>
-      <li class="category-item"><i class="fa-solid fa-leaf"></i> Plants</li>
-      <li class="category-item"><i class="fa-solid fa-bowl-rice"></i> Cereals</li>
-    </ul>
+    <li><a href="category.html"><i class="fa-solid fa-carrot"></i> Vegetables</a></li>
+
+    <li><a href="category.html"><i class="fa-solid fa-apple-whole"></i> Fruits</a></li>
+
+    <li><a href="category.html"><i class="fa-solid fa-wheat-awn"></i> Grains</a></li>
+
+    <li><a href="category.html"><i class="fa-solid fa-seedling"></i> Wheats</a></li>
+
+    <li><a href="category.html"><i class="fa-solid fa-cow"></i> Livestock</a></li>
+
+    <li><a href="category.html"><i class="fa-solid fa-jar"></i> Legumes</a></li>
+
+    <li><a href="category.html"><i class="fa-solid fa-leaf"></i> Plants</a></li>
+
+    <li><a href="category.html"><i class="fa-solid fa-bowl-rice"></i> Cereals</a></li>
+</ul>
   </aside> <!-- Fixed closing tag -->
 
   <!-- RIGHT COLUMN: THE HERO BANNER SYSTEM -->
@@ -72,8 +79,7 @@
     <div class="hero-content">
       <h2 class="hero-main-title">Connecting Farmers to Buyers, One Harvest at a time.</h2>
       <p class="hero-subtext">Discover fresh produce from trusted local farmers. Shop fruits, vegetables, grains, and livestock at fair prices while supporting local agriculture.</p>
-      <button class="get-started-btn">Get Started</button>
-      
+<a href="signup.html" class="btn btn-green nav-btn">Get Started</a>      
       <!-- Bottom Indicator Bars -->
       <div class="slider-indicators"> 
         <span class="dot active"></span>
@@ -85,7 +91,7 @@
     <!-- How the Cow Image sits on the right-hand side -->
     <div class="hero-image-wrapper">
       <!-- Use the transparent cow PNG image file you exported here -->
-      <img src="/icons/cow.svg" alt="FarmConnect Cow Art" class="hero-cow-graphic">
+      <img src="../icons/cow.svg" alt="FarmConnect Cow Art" class="hero-cow-graphic">
     </div>
 
    <!---- <button class="slider-arrow next-arrow" aria-label="Next Slide">›</button>--> 
@@ -100,13 +106,13 @@
     <a href="product.html" class="see-all-link">See All</a>
   </div>
    
-    <img src="/icons/Bars.svg" class="slider-indicator">
+    <img src="../icons/icon slider.png" class="slider-indicator">
 
  <div class="products-grid">
     
     <div class="product-card">
       <div class="card-img-wrapper">
-        <img src="/images/carrots.svg" alt="Fresh Carrots" class="product-img">
+        <img src="../image/image/product image-12.png" alt="Fresh Carrots" class="product-img">
              </div>
       <div class="card-info">
         <span class="product-category">Vegetables</span>
@@ -116,14 +122,14 @@
             <span class="old-price">₦2,000</span>
             <span class="current-price">₦1,000</span>
           </p>
-          <button class="add-to-cart-btn">Buy Now</button>
+<a href="cart.html" class="add-to-cart-btn">Buy Now</a>        
         </div>
       </div>
     </div>
 
     <div class="product-card">
       <div class="card-img-wrapper">
-        <img src="/images/corn.svg" alt="Corn" class="product-img">
+        <img src="../image/image/product image-1.png" alt="Corn" class="product-img">
        
       </div>
       <div class="card-info">
@@ -134,7 +140,7 @@
             <span class="old-price">₦2,500</span>
             <span class="current-price">₦2,000</span>
           </p>
-          <button class="add-to-cart-btn">Buy Now</button>
+<a href="cart.html" class="add-to-cart-btn">Buy Now</a>        
         </div>
       </div>
     </div>
@@ -142,7 +148,7 @@
 
     <div class="product-card">
       <div class="card-img-wrapper">
-        <img src="/images/pineapple.svg" alt="Pineapple" class="product-img">
+        <img src="../image/image/product image-11.png" alt="Pineapple" class="product-img">
         
       </div>
       <div class="card-info">
@@ -153,7 +159,7 @@
             <span class="old-price">₦3,500</span>
             <span class="current-price">₦3,000</span>
           </p>
-          <button class="add-to-cart-btn">Buy Now</button>
+<a href="cart.html" class="add-to-cart-btn">Buy Now</a>        
         </div>
       </div>
     </div>
@@ -161,7 +167,7 @@
  
     <div class="product-card">
       <div class="card-img-wrapper">
-        <img src="/images/beans.svg" alt="Beans" class="product-img">
+        <img src="../image/image/product image-8.png" alt="Beans" class="product-img">
       
       </div>
       <div class="card-info">
@@ -172,7 +178,7 @@
             <span class="old-price">₦10,000</span>
             <span class="current-price">₦9,000</span>
           </p>
-          <button class="add-to-cart-btn">Buy Now</button>
+<a href="cart.html" class="add-to-cart-btn">Buy Now</a>        
         </div>
       </div>
     </div>
@@ -184,15 +190,16 @@
 <section class="category-section">
       <div class="category-header">
     <h2 class="category-title">Top Category</h2>
-    <a href="/pages/category.html" class="right-arrow"><img src="/icons/arrow right.svg"></a>
+    <a href="/pages/category.html" class="right-arrow">
+      <img src="../icons/icon right pages.png"></a>
   </div>
    
-    <img src="/icons/Bars.svg" class="slider-indicator">
+    <img src="../icons/icon slider.png" class="slider-indicator">
   <div class="categories-image-grid">
     
     
     <div class="category-image-card">
-      <img src="/images/corn.svg" alt="Corn Category" class="cat-grid-img">
+      <img src="../image/image/product image-1.png" alt="Corn Category" class="cat-grid-img">
       <div class="category-card-overlay">
         <h3 class="cat-card-name">Corn</h3>
         <p class="cat-card-sub">108 Produce</p>
@@ -201,7 +208,7 @@
 
 
     <div class="category-image-card">
-      <img src="/images/rice.svg" alt="Rice Category" class="cat-grid-img">
+      <img src="../image/image/image 4.png" alt="Rice Category" class="cat-grid-img">
       <div class="category-card-overlay">
         <h3 class="cat-card-name">Rice</h3>
         <p class="cat-card-sub">208 Produce</p>
@@ -210,7 +217,7 @@
 
 
     <div class="category-image-card">
-      <img src="/images/millet.svg" alt="Millet Category" class="cat-grid-img">
+      <img src="../image/image/product image-3.png" alt="Millet Category" class="cat-grid-img">
       <div class="category-card-overlay">
         <h3 class="cat-card-name">Millet</h3>
         <p class="cat-card-sub">58 Produce</p>
@@ -228,7 +235,7 @@
       <span class="sale-tagline">FARMCONNECT BIGGEST SLASH SALES</span>
       <h2 class="sale-main-heading">20% Discount</h2>
       <p class="sale-subheading">on every FARM produce</p>
-      <button class="sale-action-btn">Get Started</button>
+<a href="signup.html" class="btn btn-green nav-btn">Get Started</a>
     </div>
 
   </div>
@@ -240,13 +247,13 @@
     <h2 class="recent-main-title">Recent Products</h2>
   </div>
 
-   <img src="/icons/Bars.svg" class="slider-indicator">
+   <img src="../icons/icon slider.png" class="slider-indicator">
   <!-- 4-Column Balanced Grid Matrix -->
   <div class="recent-products-grid">
     
     <div class="product-card">
       <div class="card-img-wrapper">
-        <img src="/images/plaintain.svg" alt="Plantain" class="product-img">
+        <img src="../image/image/product image-9.png" alt="Plantain" class="product-img">
         
       </div>
       <div class="card-info">
@@ -257,14 +264,14 @@
             <span class="old-price">₦6,000</span>
             <span class="current-price">₦5,000</span>
           </p>
-          <button class="add-to-cart-btn">Buy Now</button>
+<a href="cart.html" class="add-to-cart-btn">Buy Now</a>        
         </div>
       </div>
     </div>
 
  <div class="product-card">
       <div class="card-img-wrapper">
-        <img src="/images/coconut.svg" alt="Coconut" class="product-img">
+        <img src="../image/image/product image-4.png" alt="Coconut" class="product-img">
         
       </div>
       <div class="card-info">
@@ -275,14 +282,14 @@
             <span class="old-price">₦2,000</span>
             <span class="current-price">₦1,500</span>
           </p>
-          <button class="add-to-cart-btn">Buy Now</button>
+<a href="cart.html" class="add-to-cart-btn">Buy Now</a>        
         </div>
       </div>
     </div>
 
     <div class="product-card">
       <div class="card-img-wrapper">
-        <img src="/images/sorghum.svg" alt="Sorghum" class="product-img">
+        <img src="../image/image/product image-5.png" alt="Sorghum" class="product-img">
         
       </div>
       <div class="card-info">
@@ -293,14 +300,14 @@
             <span class="old-price">₦4,000</span>
             <span class="current-price">₦3,000</span>
           </p>
-          <button class="add-to-cart-btn">Buy Now</button>
+<a href="cart.html" class="add-to-cart-btn">Buy Now</a>        
         </div>
       </div>
     </div>
 
     <div class="product-card">
       <div class="card-img-wrapper">
-        <img src="/images/Tomatoes.svg" alt="Tomatoes" class="product-img">
+        <img src="../image/image/product image.png" alt="Tomatoes" class="product-img">
         
       </div>
       <div class="card-info">
@@ -311,7 +318,7 @@
             <span class="old-price">₦10,000</span>
             <span class="current-price">₦9,000</span>
           </p>
-          <button class="add-to-cart-btn">Buy Now</button>
+<a href="cart.html" class="add-to-cart-btn">Buy Now</a>        
         </div>
       </div>
     </div>
@@ -325,7 +332,7 @@
     
      <div class="product-card">
       <div class="card-img-wrapper">
-        <img src="/images/vegie.svg" alt="Vegetables" class="product-img">
+        <img src="../image/image/product image-5.png" alt="Vegetables" class="product-img">
         
       </div>
       <div class="card-info">
@@ -336,13 +343,13 @@
             <span class="old-price">₦3,000</span>
             <span class="current-price">₦2,000</span>
           </p>
-          <button class="add-to-cart-btn">Buy Now</button>
+<a href="cart.html" class="add-to-cart-btn">Buy Now</a>        
         </div>
       </div>
     </div>
    <div class="product-card">
       <div class="card-img-wrapper">
-        <img src="/images/soybean.svg" alt="Soybean" class="product-img">
+        <img src="../image/image/product image-4.png" alt="Soybean" class="product-img">
         
       </div>
       <div class="card-info">
@@ -353,14 +360,14 @@
             <span class="old-price">₦45,000</span>
             <span class="current-price">₦40,000</span>
           </p>
-          <button class="add-to-cart-btn">Buy Now</button>
+<a href="cart.html" class="add-to-cart-btn">Buy Now</a>        
         </div>
       </div>
     </div>
 
     <div class="product-card">
       <div class="card-img-wrapper">
-        <img src="/images/potatoes.svg" alt="potatoes" class="product-img">
+        <img src="../image/image/product image-2.png" alt="potatoes" class="product-img">
         
       </div>
       <div class="card-info">
@@ -371,13 +378,13 @@
             <span class="old-price">₦15,000</span>
             <span class="current-price">₦14,000</span>
           </p>
-          <button class="add-to-cart-btn">Buy Now</button>
+<a href="cart.html" class="add-to-cart-btn">Buy Now</a>        
         </div>
       </div>
     </div>
     <div class="product-card">
       <div class="card-img-wrapper">
-        <img src="/images/cassava.svg" alt="cassava" class="product-img">
+        <img src="../image/image/product image-10.png" alt="cassava" class="product-img">
         
       </div>
       <div class="card-info">
@@ -388,7 +395,7 @@
             <span class="old-price">₦5,000</span>
             <span class="current-price">₦2,000</span>
           </p>
-          <button class="add-to-cart-btn">Buy Now</button>
+<a href="cart.html" class="add-to-cart-btn">Buy Now</a>        
         </div>
       </div>
     </div>
@@ -445,7 +452,7 @@
 
      
       <div class="footer-branding-logo">
-        <img src="/images/Leaf.svg" alt="FarmConnect Sprout Graphics Logo" class="footer-sprout-img">
+        <img src="../image/logo/Leaf Logo.png" alt="FarmConnect Sprout Graphics Logo" class="footer-sprout-img">
       </div>
     </div>
 

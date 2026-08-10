@@ -164,7 +164,8 @@ body {
 .sale-banner-image-box {
   width: 100%;
   height: 320px;
-  background-image: url("/images/image.svg");
+  background-image: linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.35)),
+   url("../image/image/Rectangle\ 24.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -196,7 +197,7 @@ body {
 @media (max-width: 768px) {
   .sale-banner-image-box {
     height: auto;
-    background-image: url("/images/image.svg");
+    background-image: url("../image/image/Rectangle\ 24.png");
     padding: var(--space-5);
     background-size: cover;
     background-position: center;
@@ -237,20 +238,31 @@ body {
   margin-bottom: var(--space-5);
 }
 
-.sub-category-img-box {
-  width: 100%;
-  height: 550px;
-  background-image: url("/images/category\ carousel.svg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  box-shadow: var(--shadow-sm);
+.sub-category-img{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    
+}
+
+.sub-category-img-box{
+    text-align:center;
+     width: 100%;
+    
+}
+
+.sub-category-img-box img{
+    width:100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
 }
 
 @media (max-width: 768px) {
   .sub-category-img-box {
     height: auto;
-    background-image: url("/images/category\ carousel.svg");
+    background-image: url("/image/image/Rectangle\ 24.png");
     padding: var(--space-5);
     background-size: cover;
     background-position: center;
